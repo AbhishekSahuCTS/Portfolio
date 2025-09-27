@@ -1,0 +1,197 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #2b2e4a 0%, #1e2151 100%);
+  min-height: 100vh;
+}
+
+.portfolio-container {
+  max-width: 1200px;
+  margin: auto;
+  box-shadow: 0 4px 32px rgba(33, 147, 176, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.portfolio-main {
+  width: 100%;
+  min-height: 100vh;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 1;
+  scroll-padding-top: 72px;
+}
+
+.section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 48px auto;
+  padding: 48px 24px;
+  border-radius: 24px;
+  background: rgba(34, 40, 49, 0.85);
+  box-shadow: 0 4px 32px 0 rgba(33, 147, 176, 0.12), 0 0 24px 0 #5f5fff33;
+  backdrop-filter: blur(8px);
+}
+
+.about-me,
+.projects,
+.services,
+.experience,
+.contact {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 48px auto;
+  padding: 48px 24px;
+  border-radius: 24px;
+  background: rgba(34, 40, 49, 0.85);
+  box-shadow: 0 4px 32px 0 rgba(33, 147, 176, 0.12), 0 0 24px 0 #5f5fff33;
+  backdrop-filter: blur(8px);
+}
+
+.projects-list,
+.services-list,
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.project-card,
+.service-card,
+.experience-card {
+  background: rgba(34, 40, 49, 0.96);
+  border-radius: 18px;
+  box-shadow: 0 0 24px #5f5fff44, 0 0 8px #00c6ff44;
+  border: 2px solid #5f5fff;
+  padding: 32px 24px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 220px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.project-card:hover,
+.service-card:hover,
+.experience-card:hover {
+  box-shadow: 0 0 48px #00c6ff88, 0 0 16px #5f5fff88;
+  transform: translateY(-4px) scale(1.03);
+}
+
+.glow-border {
+  border: 2px solid #5f5fff;
+  box-shadow: 0 0 16px 2px #5f5fff99, 0 0 32px 4px #5f5fff33;
+  border-radius: 18px;
+}
+
+.button-primary {
+  background: linear-gradient(90deg, #5f5fff 0%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 12px #5f5fff44;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.button-primary:hover {
+  box-shadow: 0 4px 24px #00c6ff88;
+  transform: translateY(-2px) scale(1.04);
+}
+
+@media (max-width: 900px) {
+  .portfolio-container {
+    max-width: 100%;
+    border-radius: 0;
+  }
+  .about-me,
+  .projects,
+  .services,
+  .experience,
+  .contact {
+    padding: 24px 8px;
+    max-width: 100%;
+  }
+  .projects-list,
+  .services-list,
+  .experience-list {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .project-card,
+  .service-card,
+  .experience-card {
+    padding: 20px 10px;
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-pic {
+    margin-bottom: 1rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}

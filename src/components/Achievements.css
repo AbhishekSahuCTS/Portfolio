@@ -1,0 +1,6 @@
+.achievements {padding:3rem 1rem;background:linear-gradient(135deg,#f7fffc,#eaf6f6);}
+.achievements-list {display:flex;flex-wrap:wrap;gap:2rem;justify-content:center;}
+.achievement-card {background:#fff;border-radius:12px;box-shadow:0 2px 16px rgba(33,147,176,0.08);padding:2rem;min-width:260px;max-width:340px;}
+.achievement-card h3 {margin:0 0 0.5rem 0;color:#2193b0;}
+.achievement-card span {color:#17627a;font-size:0.95rem;}
+.achievement-card p {color:#444;}
